@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title></title>
+	<style type="text/css">
+		body{
+			display: flex;
+			background-color: black;
+			/*width: 100vh;*/
+			height: 100vh;
+			
+			border:2px solid black;
+		}
+		div.left{
+			background-image: url("C:/Users/ACER/Desktop/CSS/4th.png");
+			background-repeat: no-repeat;
+			background-size: cover;      /* Makes the image cover the entire div */
+			background-position: center; 
+
+
+			border:2px solid blue;
+			width: 50%;
+			height: 100%;
+		}
+		div.right{
+			background-color: white;
+			width: 50%;
+			height: 100%;
+			display:flex;
+			justify-content: center;
+			align-items: center;
+			border:2px solid yellow;
+			
+		}
+
+		div.right-inner{
+			width: 90%;
+			height: 80%;
+		/*	border:2px solid red;*/
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+		
+			/*text-align: center;*/
+		}
+		@media only screen and (max-width: 500px)
+		{
+					body{
+			display: flex;
+			background-color: black;
+			/*width: 100vh;*/
+			height: 100vh;
+			/*padding-left: 90px;
+			padding-right: 80px;
+			padding-top: 70px;
+			padding-bottom: 80px;*/
+			border:2px solid red;
+		}
+		div.left{
+			display: none;
+			background-image: url("C:/Users/ACER/Desktop/CSS/4th.png");
+			background-repeat: no-repeat;
+			background-size: cover;      /* Makes the image cover the entire div */
+			background-position: center; 
+
+
+			border:2px solid blue;
+			width: 50%;
+			height: 100%;
+		}
+		div.right{
+			background-color: white;
+			width: 100%;
+			height: 100%;
+			display:flex;
+			justify-content: center;
+			align-items: center;
+			border:2px solid yellow;
+			
+		}
+
+		div.right-inner{
+			width: 50%;
+			height: 80%;
+		/*	border:2px solid red;*/
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+		
+			/*text-align: center;*/
+		}
+		}
+		
+	</style>
+</head>
+<body>
+<div class="left"></div>
+<div class="right">
+	
+	<div class="right-inner">
+
+	<h1 style="color: red; text-align: left;" >Login form</h1>
+	<form style="width:100%;">
+	<label style="font-family: cursive;" for="email:">Email</label><br>
+	<input style="width: 100%;" type="email" id="email" name="email"><br>
+	<label style="font-family: cursive;" for="password">Password:</label><br>
+	<input style="width: 100%;" type="password" name="password" id="password"><br><br>
+	<input style="font-family: cursive;" type="radio" name="Remember Me" id="Remember Me">Remember Me
+	<br><br>
+	<label for="Login"></label>
+	<input style="width: 100%; background-color: red; color: white; border: 3px solid red;" type="submit" value="Login" name="Login" id="Login">
+	</form>
+	
+	</div>
+
+
+
+</div>
+</body>
+</html>

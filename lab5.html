@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title></title>
+	<style type="text/css">
+		body{
+			position: fixed;
+			background-color: #393f49;
+			height: 80vh;
+			width: 1000px;
+			margin: auto;
+			padding: 50px;
+
+		}
+		p.innerbox{
+
+            position: fixed;
+			border-color: white;
+			background-color: white;
+			border-style: solid;
+			border-top: 30px;
+			border-right: 0px;
+			border-left: 0px;
+			border-bottom: 0px;
+			border-radius: 0.15em;
+			width: 1420px;
+			height: 5vh;
+
+
+		}
+		div.redcicle{
+			border-color: red;
+			background-color: red;
+			border-style: solid;
+			border-top: 10px;
+			border-right: 10px;
+			border-left: 10px;
+			border-bottom: 10px;
+			border-radius: 50%;
+			position: absolute;
+			top: 83px;
+			left: 85px;
+			width: 10px;
+			height: 10px;
+		}
+		div.yellowcicle{
+			border-color: yellow;
+			background-color: yellow;
+			border-style: solid;
+			border-top: 10px;
+			border-right: 10px;
+			border-left: 10px;
+			border-bottom: 10px;
+			border-radius: 50%;
+			position: absolute;
+			top: 83px;
+			left: 110px;
+			width: 10px;
+			height: 10px;
+		}
+		div.greencicle{
+			border-color: #00a876;
+			background-color: #00a876;
+			border-style: solid;
+			border-top: 10px;
+			border-right: 10px;
+			border-left: 10px;
+			border-bottom: 10px;
+			border-radius: 50%;
+			position: absolute;
+			top: 83px;
+			left: 132px;
+			width: 10px;
+			height: 10px;
+		}
+		div.leftbox{
+			position: absolute;
+			top: 98px;
+			border-color: black;
+			background-color: black;
+			border-style: solid;
+			border-top: 30px;
+			border-right: 30px;
+			border-left: 30px;
+			border-bottom: 30px;
+			border-radius: 0em;
+			width: 800px;
+			height: 58vh;
+			color:  grey;
+		}
+		div.rightbox{
+			position: absolute;
+			top: 98px;
+			left: 970px;
+			border-color: #00a876;
+			background-color: #00a876;
+			border-style: solid;
+			border-top: 30px;
+			border-right: 30px;
+			border-left: 30px;
+			border-bottom: 30px;
+			border-radius: 0em;
+			width: 439px;
+			height: 66vh;
+			padding: 30px;
+		}
+		span{
+			color: grey;
+			font-size: x-small;
+		}
+
+		div.register input[type="submit"]
+		{
+			background-color: #00a876;
+			border: 3px solid #00a876;
+		}
+		div.emailbox input[type="email"]
+		{
+			border-top: 0px;
+			border-right: 0px;
+			border-left: 0px;
+			border-bottom: 2px;
+			border-style: solid;
+			border-color: white;
+			color: white;
+			background-color: #00a876;
+		}
+		div.passwordbox input[type="text"]
+		{
+			border-top: 0px;
+			border-right: 0px;
+			border-left: 0px;
+			border-bottom: 2px;
+			border-style: solid;
+			border-color: white;
+			color: white;
+			background-color:#00a876;
+		}
+
+
+	   .emailbox input[type="email"]:focus,
+       .passwordbox input[type="text"]:focus 
+       {
+       outline: none;
+       }
+	   
+	}
+	
+
+	</style>
+</head>
+<body>
+<p class="innerbox">
+<div>
+	<div class="redcicle"></div>
+	<div class="yellowcicle"></div>	
+	<div class="greencicle"></div>
+</div>
+</p>
+<div class="leftbox" style="padding: 60px;">
+	<img src="https://cosy.erc.edu/assets/my-erc/img/logo-white.png" width="120px" height="55vh">
+	<br><br><br>
+
+	<h1 style="color: white">Welcome</h1>
+<p style="line-height: 0.1px;">	Register for an ERC account here.</p>
+<br>
+<p>
+Register for a free ERC account here and get access to the webpage, academy, and MyERC membership portal. Tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui.
+</p>
+<div class="register">
+<form>
+	<input type="submit" name="Register" value="Register">
+</form>
+</div>
+<br><br><br>
+	<span style="border: 10px solid black; ">CHOOSE LANGUAGE</span>
+ <span style="border: 10px solid black; ">HELP CENTER </span>
+<span style="border: 10px solid black; ">ERC WEBSITE </span>
+<span style="border: 10px solid black; ">ERC WEBSHOP</span>
+</div>
+<div class="rightbox"><br><br><br><br><br><br><br><br><br>
+
+		<h1 style="color: white">Or login to your account</h1>
+		<div class="emailbox">
+			<form>
+		<label for="email"></label>		
+		<input type="email" name="email" id="email" value="Your email">
+	</form><br>
+
+ </div>
+ <div class="passwordbox">
+			<form>
+		<label for="password"></label>
+		<input type="text" name="password" value="Password" id="password">
+	</form>
+</div><br>
+<div>
+<input type="submit" id="LOGIN" name="LOGIN" value="LOGIN">
+
+<p style="border: 3px solid #00a876; position: absolute; left: 208px; top: 340px; color: white;">Forgot password?</p>
+
+</div>
+
+</body>
+</html>

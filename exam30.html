@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title></title>
+	<style type="text/css">
+		body {
+			position: fixed;
+			background-color: black;
+			width: 100%;
+			height: 75vh;
+			padding-left: 90px;
+			padding-right: 80px;
+			padding-top: 70px;
+			padding-bottom: 80px;
+		}
+		div.left {
+			position: fixed;
+			background-image: url("C:/Users/ACER/Desktop/CSS/4th.png");
+			background-repeat: no-repeat;
+			width: 660px;
+			height: 80vh;
+		}
+		div.right {
+			background-color: white;
+			width: 470px;
+			height: 57vh;
+			position: absolute;
+			top: 70px;
+			left: 750px;
+			padding: 80px;
+		}
+
+		/* ✅ MEDIA QUERY to hide left image on mobile */
+		@media screen and (max-width: 768px) {
+			body {
+				padding: 10px;
+				position: static;
+			}
+			div.left {
+				display: none; /* ✅ Hides image section */
+			}
+			div.right {
+				position: static;
+				width: 100%;
+				height: auto;
+				padding: 20px;
+			}
+		}
+	</style>
+</head>
+<body>
+	<div class="left"></div>
+	<div class="right">
+		<h1 style="color: red">Login form</h1>
+		<form>
+			<label style="font-family: cursive;" for="email:">Email</label><br>
+			<input style="width: 100%;" type="email" id="email" name="email"><br>
+			<label style="font-family: cursive;" for="password">Password:</label><br>
+			<input style="width: 100%;" type="password" name="password" id="password"><br><br>
+			<input style="font-family: cursive;" type="radio" name="Remember Me" id="Remember Me">Remember Me
+			<br><br>
+			<label for="Login"></label>
+			<input style="width: 100%; background-color: red; color: white; border: 3px solid red;" type="submit" value="Login" name="Login" id="Login">
+		</form>
+	</div>
+</body>
+</html>

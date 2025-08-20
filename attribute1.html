@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<style type="text/css">
+		a[target]
+		{
+			background-color: green;
+		}
+		[class|=one]
+		{
+			background-color: yellow;
+		}
+		[class^=three]
+		{
+			background-color: violet;
+		}
+		[class$=four]
+		{
+			background-color: pink;
+		}
+	</style>
+</head>
+<body>
+<a href="#">Link 1</a>
+<a href="#" target="_blank">Link 2</a>
+<a href="#">Link 3</a>
+<p class="one-two">This is yellow</p>
+<p class="onetwo">Not yellow</p>
+<p class="threepeople">Violet</p>
+<p class="three-people">Violet</p>
+<p class="peoplethree">Not violet</p>
+<p class="fourpeople">not pink</p>
+<p class="four-people">not pink</p>
+<p class="peoplefour">pink</p>
+</body>
+</html>
